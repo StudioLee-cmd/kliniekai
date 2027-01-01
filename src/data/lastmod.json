@@ -168,7 +168,7 @@
   "sha256": "e24248b76e568aab01cf129ac51f43365ead8999d14108c72adc79e1a22b6788"
  },
  "intramed-mijndiad-evicare-wat-ze-niet-regelen": {
-  "lastmod": "2026-12-30T07:09:54+00:00",
+  "lastmod": "2026-12-30T08:10:05+01:00",
   "sha256": "1a0cee93e32bb0e37f4c8088247732d27cf4a4d193d7cfabe7b52864c68f4ace"
  },
  "klantcommunicatie-kliniek-no-shows": {
@@ -431,6 +431,10 @@
   "lastmod": "2026-11-20T15:53:20+01:00",
   "sha256": "09a51ffcc7d517d4cae212b8b3623ce8469475a12edc4f8a543b42587daaee04"
  },
+ "website-inhoud-fysiopraktijk-wat-er-op-hoort": {
+  "lastmod": "2027-01-01T00:03:55+00:00",
+  "sha256": "14b2f550f0631e999fd4af19c057cb4d02174531dab7eed27913790baaf3abdb"
+ },
  "whatsapp-chatbot-cosmetische-kliniek-discreet": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "91d32c998702f65cd217e25789f7bcf75206fa9bc5892705e0f459bc82d15503"
@@ -444,7 +448,7 @@
   "sha256": "c0a080e736efb5d4beb8a9f800906f9c04d0197ff9b88f5a04c32250e35e3a08"
  },
  "zorgkaart-reviews-automatiseren": {
-  "lastmod": "2026-11-13T07:41:34+01:00",
-  "sha256": "ee39cb19a64df29cbbfc340c28052a47f20737901b7739195e8c4d64fc13e895"
+  "lastmod": "2027-01-01T00:03:55+00:00",
+  "sha256": "4a5905b0790bd98c31052b340b63061fb79f8eefe1a7fde06bc692aaba4638f9"
  }
 }

@@ -6,5 +6,21 @@
     "related": "after",
     "summary": "first",
     "table": "wide"
+  },
+  "website-inhoud-fysiopraktijk-wat-er-op-hoort": {
+    "cover": "last",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "intro",
+    "table": "wide"
+  },
+  "zorgkaart-reviews-automatiseren": {
+    "cover": "first",
+    "position": "left",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
   }
 }
